@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+.DS_Store
+node_modules/
+build/
+dist/
+.dart_tool/
+__pycache__/
